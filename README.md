@@ -19,10 +19,10 @@
 
 ## Документы
 
-- Сайт сервиса: https://gatika.shluz.deno.net
-- Пользовательское соглашение: https://gatika.shluz.deno.net/legal/terms.html
-- Политика конфиденциальности: https://gatika.shluz.deno.net/legal/privacy.html
-- Сторонние компоненты и лицензии: https://gatika.shluz.deno.net/legal/licenses.html
+- Сайт сервиса: https://gatika.ru
+- Пользовательское соглашение: https://gatika.ru/legal/terms.html
+- Политика конфиденциальности: https://gatika.ru/legal/privacy.html
+- Сторонние компоненты и лицензии: https://gatika.ru/legal/licenses.html
 
 ## Сторонние компоненты
 
